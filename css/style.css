@@ -189,3 +189,11 @@ body {
         flex: 1 1 100%;
     }
 }
+
+.container > section:not(.hero-section) {
+    margin-bottom: 2.5rem;
+}
+
+.container > section > ul {
+    padding-left: 1.5rem;
+}
