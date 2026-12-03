@@ -9,6 +9,7 @@
     --color-red: #d93832;
     --color-yellow: #efc438;
     --color-green: #278552;
+    --color-orange: #f28c28;
     --font-family: Arial, Helvetica, sans-serif;
     --max-width: 1280px;
     --spacing: 1rem;
@@ -627,6 +628,10 @@ tbody th {
     background-color: var(--color-primary);
 }
 
+.tile-orange {
+    background-color: var(--color-orange);
+}
+
 .tile-yellow {
     background-color: var(--color-yellow);
 }
@@ -889,5 +894,314 @@ tbody th {
 @media (prefers-reduced-motion: reduce) {
     .featured-card:hover .project-preview img {
         transform: none;
+    }
+}
+
+/* about page */
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 0;
+    border-bottom: 2px solid var(--color-text);
+}
+
+.about-introduction {
+    min-width: 0;
+}
+
+.about-introduction h1 {
+    font-size: clamp(2.75rem, 5.5vw, 4.75rem);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.06em;
+    margin-bottom: 2rem;
+}
+
+.about-introduction h1 span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.about-introduction > p:not(.eyebrow) {
+    max-width: 600px;
+    font-size: 1.05rem;
+}
+
+.profile-panel {
+    position: relative;
+    min-width: 0;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-text);
+    padding: 2rem;
+}
+
+.profile-decoration {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.profile-decoration span {
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--color-text);
+}
+
+.profile-decoration span:nth-child(1) {
+    background-color: var(--color-primary);
+}
+
+.profile-decoration span:nth-child(2) {
+    background-color: var(--color-yellow);
+}
+
+.profile-decoration span:nth-child(3) {
+    background-color: var(--color-red);
+}
+
+.profile-decoration span:nth-child(4) {
+    background-color: var(--color-orange);
+}
+
+.profile-decoration span:nth-child(5) {
+    background-color: var(--color-green);
+}
+
+.profile-decoration span:nth-child(6) {
+    background-color: var(--color-surface);
+}
+
+.profile-panel h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.profile-details dt {
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.profile-details dd {
+    font-weight: 600;
+    margin: 0.25rem 0 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.profile-details dd:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+/* interests */
+
+.interests-section,
+.technical-section {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    align-items: start;
+    gap: 2rem;
+    padding: 3rem 0;
+    border-bottom: 1px solid var(--color-text);
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.interest-item {
+    min-width: 0;
+    padding: 1rem 0;
+}
+
+.interest-item h3 {
+    margin-top: 1rem;
+}
+
+.interest-item p {
+    color: var(--color-muted);
+    margin-bottom: 0;
+}
+
+.interest-shape {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+.shape-blue {
+    background-color: var(--color-primary);
+}
+
+.shape-yellow {
+    background-color: var(--color-yellow);
+    border-radius: 50%;
+}
+
+.shape-red {
+    background-color: var(--color-red);
+    transform: rotate(12deg);
+}
+
+.shape-green {
+    background-color: var(--color-green);
+    border-radius: 50% 0 0 50%;
+}
+
+/* technical toolkit */
+
+.toolkit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.toolkit-group {
+    min-width: 0;
+    border-top: 3px solid var(--color-text);
+    padding-top: 1rem;
+}
+
+.toolkit-group h3 {
+    font-size: 1.1rem;
+}
+
+.technology-list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+.technology-list li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--color-border);
+    font-weight: 600;
+}
+
+/* personal interests */
+
+.beyond-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    padding: 3rem 0;
+    border-bottom: 1px solid var(--color-text);
+}
+
+.hobby-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+    padding: 3rem;
+    background-color: var(--color-yellow);
+}
+
+.hobby-cube {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    width: 100%;
+    max-width: 220px;
+    transform: rotate(-10deg);
+}
+
+.hobby-content h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+}
+
+/* career goal */
+
+.career-section {
+    padding: 4rem 0;
+}
+
+.career-section h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.05em;
+}
+
+.career-section h2 span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.career-section > p:not(.eyebrow) {
+    max-width: 650px;
+    color: var(--color-muted);
+}
+
+/* responsive about */
+
+@media (max-width: 1024px) {
+    .about-hero {
+        gap: 2rem;
+    }
+
+    .interests-section,
+    .technical-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .interests-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero,
+    .beyond-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-hero {
+        padding: 3rem 0;
+    }
+
+    .hobby-art {
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .interests-grid,
+    .toolkit-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .interests-grid {
+        gap: 1rem;
+    }
+
+    .profile-panel {
+        padding: 1.25rem;
+    }
+
+    .hobby-art {
+        min-height: 240px;
+        padding: 2rem;
+    }
+
+    .hobby-cube {
+        max-width: 180px;
+    }
+
+    .career-section {
+        padding: 3rem 0;
     }
 }
