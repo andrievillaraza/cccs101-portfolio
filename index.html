@@ -1,76 +1,265 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home | CCCS 101 Student Portfolio</title>
+    <title>Home | George Andrie P. Villaraza</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content"> Skip to main content </a>
+
     <header class="site-header">
       <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
+        <a href="index.html" aria-label="Go to homepage">
+          <span class="brand-cube" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </a>
       </div>
-      <nav class="main-nav" aria-label="Main Navigation">
+
+      <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-links">
           <li>
             <a href="index.html" class="active" aria-current="page">Home</a>
           </li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
+          <li><a href="domains.html">Domains</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <main class="container">
-      <section class="hero-section">
-        <h1>Welcome to My Computing Portfolio</h1>
-        <p class="subtitle">
-          Bachelor of Science in Computer Science | Camarines Sur Polytechnic
-          Colleges
-        </p>
-        <p>
-          This web artifact demonstrates applied competencies in semantic HTML5
-          markup, accessible media embedding, and responsive CSS Flexbox layouts
-          developed during CCCS 101.
-        </p>
+    <main id="main-content" class="container">
+      <section class="home-hero">
+        <div class="hero-content">
+          <p class="eyebrow">BSCS Portfolio</p>
+
+          <h1>Building useful things with <span>code.</span></h1>
+
+          <p class="hero-description">
+            I'm George Andrie P. Villaraza, a Computer Science student at
+            Camarines Sur Polytechnic Colleges. I enjoy exploring technology,
+            developing software, and solving Rubik's Cubes in my free time.
+          </p>
+
+          <p class="hero-description">
+            This portfolio presents my personal projects, computing coursework,
+            research, and reflections throughout CCCS 101.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn">
+              View My Projects
+              <svg
+                class="link-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16M14 6l6 6-6 6" />
+              </svg>
+            </a>
+
+            <a href="about.html" class="btn btn-secondary"> About Me </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-block art-blue"></div>
+          <div class="art-block art-red"></div>
+          <div class="art-block art-yellow"></div>
+
+          <div class="cube-mosaic">
+            <span class="tile tile-blue"></span>
+            <span class="tile tile-yellow"></span>
+            <span class="tile tile-red tile-shift-right"></span>
+
+            <span class="tile tile-white"></span>
+            <span class="tile tile-blue"></span>
+            <span class="tile tile-green"></span>
+
+            <span class="tile tile-yellow tile-shift-left"></span>
+            <span class="tile tile-red"></span>
+            <span class="tile tile-white"></span>
+          </div>
+
+        </div>
       </section>
 
-      <section class="featured-areas">
-        <h2 class="section-title">Featured Learning Areas</h2>
-        <div class="cards-grid">
-          <article class="card">
+    <section class="selected-work">
+    <div class="section-intro">
+        <p class="eyebrow">Featured Work</p>
+
+        <h2>Selected Projects</h2>
+
+        <p>
+            Personal software projects that address
+            real-world needs through computing.
+        </p>
+
+        <a href="projects.html#personal-projects" class="text-link">
+            View All Projects
+            <svg class="link-icon" width="20" height="20"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 aria-hidden="true">
+                <path d="M4 12h16M14 6l6 6-6 6"/>
+            </svg>
+        </a>
+    </div>
+
+    <div class="featured-projects">
+        <article class="featured-card sagip-card">
+            <div class="project-preview">
+                <img src="assets/images/sagipkonek.webp"
+                     alt="Sagip Konek interface for submitting and managing community aid requests"
+                     width="1200"
+                     height="595"
+                     loading="lazy">
+            </div>
+
+            <div class="featured-card-content">
+                <p class="artifact-meta">Community Aid Platform</p>
+
+                <h3>Sagip Konek</h3>
+
+                <p>
+                    A web-based platform designed to help barangays,
+                    donors, and organizations coordinate disaster relief
+                    and manage community resource requests.
+                </p>
+
+                <a href="projects.html#sagip-konek"
+                   class="text-link">
+                    View Project
+                    <svg class="link-icon" width="20" height="20"
+                         viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         aria-hidden="true">
+                        <path d="M6 18L18 6M6 6h12v12"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+        <article class="featured-card umabot-card">
+            <div class="project-preview">
+                <img src="assets/images/umabot.webp"
+                     alt="UmaBot prototype demonstrating agricultural conversations in Central Bikol"
+                     width="1200"
+                     height="594"
+                     loading="lazy">
+            </div>
+
+            <div class="featured-card-content">
+                <p class="artifact-meta">Agricultural AI Chatbot</p>
+
+                <h3>UmaBot</h3>
+
+                <p>
+                    An AI chatbot prototype designed to help farmers
+                    access agricultural information and answers to
+                    everyday farming questions in Central Bikol.
+                </p>
+
+                <a href="projects.html#umabot"
+                   class="text-link">
+                    View Project
+                    <svg class="link-icon" width="20" height="20"
+                         viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         aria-hidden="true">
+                        <path d="M6 18L18 6M6 6h12v12"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+    </div>
+</section>
+
+      <section class="academic-work">
+        <p class="eyebrow">CCCS 101</p>
+
+        <h2>Academic Portfolio</h2>
+
+        <p class="section-description">
+          A collection of coursework, research, and learning experiences from
+          Introduction to Computing.
+        </p>
+
+        <div class="learning-grid">
+          <article class="learning-card">
             <h3>Computational Thinking</h3>
-            <p>
-              Decomposing real-world problems into structured pseudocode
-              algorithms and standard ISO flowchart diagrams.
-            </p>
-            <a href="projects.html#computational-thinking" class="btn"
-              >Explore Artifacts &rarr;</a
-            >
+
+            <p>Algorithms, flowcharts, and structured problem-solving.</p>
+
+            <a href="projects.html#computational-thinking">
+              Explore Artifacts
+            </a>
           </article>
 
-          <article class="card">
+          <article class="learning-card">
             <h3>Computer Systems &amp; CLI</h3>
+
             <p>
-              Exploring von Neumann hardware architecture, binary/hex data
-              representation, and Linux terminal file management.
+              Computer hardware, data representation, and command-line
+              operations.
             </p>
-            <a href="projects.html#systems-cli" class="btn"
-              >Explore Artifacts &rarr;</a
-            >
+
+            <a href="projects.html#systems-cli"> Explore Artifacts </a>
           </article>
 
-          <article class="card">
-            <h3>Networks &amp; Security</h3>
+          <article class="learning-card">
+            <h3>Networking &amp; Security</h3>
+
             <p>
-              Analyzing TCP/IP protocol suites, client-server DNS resolution
-              paths, malware taxonomies, and the CIA security triad.
+              Computer networks, communication protocols, and information
+              security.
             </p>
-            <a href="projects.html#networking-security" class="btn"
-              >Explore Artifacts &rarr;</a
-            >
+
+            <a href="projects.html#networking-security"> Explore Artifacts </a>
+          </article>
+
+          <article class="learning-card">
+            <h3>Applied Computing</h3>
+
+            <p>
+              Computing applications, emerging technologies, and local community
+              needs.
+            </p>
+
+            <a href="domains.html">Explore Domains</a>
+          </article>
+
+          <article class="learning-card">
+            <h3>Personal Reflections</h3>
+
+            <p>
+              Digital citizenship, computing ethics, and my development as a
+              student.
+            </p>
+
+            <a href="reflections.html">Read Reflections</a>
+          </article>
+
+          <article class="learning-card">
+            <h3>Web Development</h3>
+
+            <p>
+              The development of this accessible and responsive e-portfolio.
+            </p>
+
+            <a href="projects.html#web-development"> Explore Development </a>
           </article>
         </div>
       </section>
@@ -79,8 +268,9 @@
     <footer class="site-footer">
       <p>
         &copy; 2026 George Andrie P. Villaraza | Camarines Sur Polytechnic
-        Colleges, Nabua, Camarines Sur.
+        Colleges.
       </p>
+
       <p>Built with Semantic HTML5 and Vanilla CSS.</p>
     </footer>
   </body>
