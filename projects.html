@@ -3,14 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects | CCCS 101 Student Portfolio</title>
+    <title>Projects | George Andrie P. Villaraza</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content"> Skip to main content </a>
+
     <header class="site-header">
       <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
+        <a href="index.html" aria-label="Go to homepage">
+          <span class="brand-cube" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </a>
       </div>
+
       <nav class="main-nav" aria-label="Main Navigation">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
@@ -20,75 +30,632 @@
               >Projects</a
             >
           </li>
+          <li><a href="domains.html">Domains</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <main class="container">
-      <section class="hero-section">
-        <h1>Laboratory Projects</h1>
-        <p class="subtitle">
-          Selected artifacts from CCCS 101: Introduction to Computing
+    <main id="main-content" class="container">
+      <section class="projects-hero">
+        <div class="projects-introduction">
+          <p class="eyebrow">Projects &amp; Artifacts</p>
+
+          <h1>
+            From learning
+            <span>to building.</span>
+          </h1>
+
+          <p>
+            A collection of academic activities, practical exercises, and
+            personal software projects that demonstrate my development as a
+            Computer Science student.
+          </p>
+        </div>
+
+        <div class="projects-decoration" aria-hidden="true">
+          <span class="tile tile-blue"></span>
+          <span class="tile tile-yellow"></span>
+          <span class="tile tile-red"></span>
+
+          <span class="tile tile-white"></span>
+          <span class="tile tile-orange"></span>
+          <span class="tile tile-green"></span>
+
+          <span class="tile tile-green"></span>
+          <span class="tile tile-red"></span>
+          <span class="tile tile-blue"></span>
+        </div>
+      </section>
+
+      <nav class="section-nav" aria-label="Project categories">
+        <ul>
+          <li>
+            <a href="#computational-thinking">
+              <span
+                class="section-marker marker-blue"
+                aria-hidden="true"
+              ></span>
+              Computational Thinking
+            </a>
+          </li>
+
+          <li>
+            <a href="#systems-cli">
+              <span
+                class="section-marker marker-yellow"
+                aria-hidden="true"
+              ></span>
+              Systems &amp; CLI
+            </a>
+          </li>
+
+          <li>
+            <a href="#networking-security">
+              <span class="section-marker marker-red" aria-hidden="true"></span>
+              Networking &amp; Security
+            </a>
+          </li>
+
+          <li>
+            <a href="#web-development">
+              <span
+                class="section-marker marker-orange"
+                aria-hidden="true"
+              ></span>
+              Web Development
+            </a>
+          </li>
+
+          <li>
+            <a href="#personal-projects">
+              <span
+                class="section-marker marker-green"
+                aria-hidden="true"
+              ></span>
+              Personal Projects
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section id="computational-thinking" class="project-section">
+        <div class="project-section-heading">
+          <span class="section-marker marker-blue" aria-hidden="true"></span>
+
+          <h2>Computational Thinking</h2>
+        </div>
+
+        <p class="section-description">
+          Activities demonstrating algorithm design, logical reasoning, and
+          structured problem-solving.
         </p>
-      </section>
 
-      <section id="computational-thinking" class="project-group">
-        <h2>Computational Thinking</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Payroll Computation Flowchart</h3>
+        <div class="artifact-grid">
+          <article class="card artifact-card">
+            <h3>Academic Standing Flowchart</h3>
+
+            <p class="artifact-meta">
+              Learning Task 2 — Problem Set 2 | Flowchart | Visual Modeling and
+              Decision-Making
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/latin-honors-flowchart.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/latin-honors-flowchart.webp"
+                  alt="Flowchart showing the decision process for determining a student's academic standing and Latin honors eligibility"
+                  width="1200"
+                  height="1223"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                Flowchart of the academic standing and Latin honors eligibility
+                checker. Select the image to view its full size in a new tab.
+              </figcaption>
+            </figure>
+
             <p>
-              An ISO-standard flowchart and matching pseudocode that compute
-              gross pay, deductions, and net pay for an employee.
+              <strong>What I did:</strong>
+              I created a flowchart to determine academic standing and Latin
+              honors eligibility using the criteria provided in Learning Task 2.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              The flowchart helped me understand how decision symbols and
+              branching paths can organize a problem before writing an
+              algorithm.
             </p>
           </article>
-          <article class="card">
-            <h3>ATM Withdrawal Algorithm</h3>
+
+          <article class="card artifact-card">
+            <h3>Latin Honors Eligibility Algorithm</h3>
+
+            <p class="artifact-meta">
+              Learning Task 2 — Problem Set 2 | Pseudocode | Nested Conditionals
+              and Logical Operators
+            </p>
+
+            <pre
+              tabindex="0"
+              aria-label="Latin honors eligibility pseudocode"
+            ><code>ALGORITHM CheckLatinHonorsEligibility
+BEGIN
+    PROMPT "Enter student name: "
+    INPUT student_name
+
+    PROMPT "Enter General Weighted Average (GWA): "
+    INPUT gwa
+
+    PROMPT "Enter total credit units: "
+    INPUT total_units
+
+    PROMPT "Enter number of failing grades: "
+    INPUT failing_count
+
+    PROMPT "Does the student have disciplinary violations (TRUE/FALSE): "
+    INPUT has_violation
+
+    IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
+        SET status &lt;- "DISQUALIFIED / NON-GRADUATING"
+    ELSE
+        IF has_violation == TRUE THEN
+            SET status &lt;- "REGULAR GRADUATE (Latin Honors Forfeited)"
+        ELSE
+            IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
+                SET status &lt;- "SUMMA CUM LAUDE"
+            ELSE IF gwa &lt;= 1.45 THEN
+                SET status &lt;- "MAGNA CUM LAUDE"
+            ELSE IF gwa &lt;= 1.75 THEN
+                SET status &lt;- "CUM LAUDE"
+            ELSE IF gwa &lt;= 2.00 THEN
+                SET status &lt;- "ACADEMIC DISTINCTION (Non-Latin Honor)"
+            ELSE
+                SET status &lt;- "REGULAR GRADUATE"
+            ENDIF
+        ENDIF
+    ENDIF
+
+    DISPLAY "--- ACADEMIC STANDING REPORT ---"
+    DISPLAY "Student Name: ", student_name
+    DISPLAY "GWA: ", gwa
+    DISPLAY "Status: ", status
+END</code></pre>
+
             <p>
-              A decision-heavy flowchart that validates a PIN, checks the
-              balance, and dispenses cash only when every condition passes.
+              <strong>What I did:</strong>
+              I wrote pseudocode that checks the given academic criteria through
+              nested conditional statements and displays an academic standing
+              report.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I learned why the order of conditions matters, especially when
+              disqualifying conditions must be checked before honor
+              classifications.
             </p>
           </article>
         </div>
       </section>
 
-      <section id="systems-cli" class="project-group">
-        <h2>Computer Systems &amp; CLI</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Number Systems Worksheet</h3>
+      <section id="systems-cli" class="project-section">
+        <div class="project-section-heading">
+          <span class="section-marker marker-yellow" aria-hidden="true"></span>
+
+          <h2>Computer Systems &amp; CLI</h2>
+        </div>
+
+        <p class="section-description">
+          Practical exercises exploring computer hardware, operating systems,
+          directory navigation, and command-line file management.
+        </p>
+
+        <div class="artifact-grid">
+          <article class="card artifact-card">
+            <h3>Computer System Specifications</h3>
+
+            <p class="artifact-meta">
+              Self-Directed Exercise — Weeks 5 &amp; 6 | System Inspection |
+              Hardware Identification and System Analysis
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/system-specifications.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/system-specifications.webp"
+                  alt="PowerShell output displaying the computer's processor, RAM, SSD capacity, and operating system information"
+                  width="1088"
+                  height="820"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                Computer hardware and operating system specifications retrieved
+                using PowerShell.
+              </figcaption>
+            </figure>
+
             <p>
-              Step-by-step conversions between binary, decimal, and hexadecimal,
-              including two's complement signed values.
+              <strong>What I did:</strong>
+              I used PowerShell to retrieve my computer's processor, memory,
+              storage, and operating system specifications.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I learned to distinguish hardware specifications from operating
+              system information and retrieve these details through terminal
+              commands.
             </p>
           </article>
-          <article class="card">
-            <h3>Linux File Management Log</h3>
+
+          <article class="card artifact-card">
+            <h3>CLI File Management and Navigation</h3>
+
+            <p class="artifact-meta">
+              Self-Directed Exercise — Weeks 5 &amp; 6 | Command-Line Exercise |
+              File Management and Directory Navigation
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/cli-file-management.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/cli-file-management.webp"
+                  alt="Terminal commands demonstrating directory navigation, file creation, copying, renaming, and deletion"
+                  width="1002"
+                  height="671"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                Practical file management and directory navigation using
+                Unix-style commands in Git Bash.
+              </figcaption>
+            </figure>
+
             <p>
-              A terminal session that builds a directory tree with
-              <code>mkdir</code>, <code>cd</code>, <code>cp</code>, and
-              <code>mv</code> using absolute and relative paths.
+              <strong>What I did:</strong>
+              I practiced navigating directories and creating, copying,
+              renaming, and deleting files using Git Bash.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I learned how directory paths and commands such as cd, ls, cp, mv,
+              and rm help manage files without a graphical interface.
             </p>
           </article>
         </div>
       </section>
 
-      <section id="networking-security" class="project-group">
-        <h2>Networks &amp; Security</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>DNS Resolution Trace</h3>
+      <section id="networking-security" class="project-section">
+        <div class="project-section-heading">
+          <span class="section-marker marker-red" aria-hidden="true"></span>
+
+          <h2>Networking &amp; Security</h2>
+        </div>
+
+        <p class="section-description">
+          Practical demonstrations exploring domain name resolution, network
+          communication, cryptographic hashing, and data integrity.
+        </p>
+
+        <div class="artifact-grid">
+          <article class="card artifact-card">
+            <h3>Programmatic DNS Resolution</h3>
+
+            <p class="artifact-meta">
+              Self-Directed Exercise — Weeks 7 &amp; 8, Section 5 | Python
+              Demonstration | DNS Resolution and IP Addressing
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/dns-resolution.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/dns-resolution.webp"
+                  alt="Python terminal output showing domain names being resolved into IPv4 addresses"
+                  width="1200"
+                  height="679"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                DNS resolution using Python's socket module, adapted from the
+                CCCS 101 lesson example.
+              </figcaption>
+            </figure>
+
             <p>
-              A labeled walkthrough of how a browser resolves a domain name
-              through the resolver, root, TLD, and authoritative servers.
+              <strong>What I did:</strong>
+              I ran the lesson-based Python demonstration using the socket
+              module to resolve the domain names of Google and Wikipedia into
+              IPv4 addresses.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I learned that DNS helps translate domain names into IP addresses
+              that computers use for network communication.
             </p>
           </article>
-          <article class="card">
-            <h3>Home Network Security Audit</h3>
+
+          <article class="card artifact-card">
+            <h3>SHA-256 Hashing and the Avalanche Effect</h3>
+
+            <p class="artifact-meta">
+              Self-Directed Exercise — Weeks 7 &amp; 8, Section 9 | Python
+              Demonstration | Cryptographic Hashing and Data Integrity
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/sha256-hashing.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/sha256-hashing.webp"
+                  alt="Python terminal output comparing SHA-256 hash digests of two slightly different text inputs"
+                  width="1200"
+                  height="685"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                SHA-256 hash comparison demonstrating the avalanche effect,
+                adapted from the CCCS 101 lesson example.
+              </figcaption>
+            </figure>
+
             <p>
-              A checklist applying the CIA triad and defense-in-depth to a
-              typical home Wi-Fi network.
+              <strong>What I did:</strong>
+              I ran a lesson-based Python demonstration using hashlib to compare
+              SHA-256 hashes of two inputs that differed by one character.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I observed how a small input change produces a substantially
+              different hash, illustrating the avalanche effect and the
+              usefulness of hashing for checking data integrity.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="web-development" class="project-section">
+        <div class="project-section-heading">
+          <span class="section-marker marker-orange" aria-hidden="true"></span>
+
+          <h2>Web Development</h2>
+        </div>
+
+        <p class="section-description">
+          The development of my web-based e-portfolio, from its initial
+          structure to its final visual design.
+        </p>
+
+        <div class="artifact-grid">
+          <article class="card artifact-card">
+            <h3>Laboratory Exercise 4</h3>
+
+            <p class="artifact-meta">
+              Laboratory Exercise 4 | Initial E-Portfolio | Semantic HTML5 and
+              External CSS
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/original.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/original.webp"
+                  alt="Original CCCS 101 e-portfolio developed during Laboratory Exercise 4"
+                  width="1200"
+                  height="590"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                The initial version of my e-portfolio developed during
+                Laboratory Exercise 4.
+              </figcaption>
+            </figure>
+
+            <p>
+              <strong>What I did:</strong>
+              I developed the initial multi-page e-portfolio using semantic
+              HTML, an external stylesheet, and shared navigation.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I learned how HTML structure, CSS styling, and relative links work
+              together to organize a website.
+            </p>
+          </article>
+
+          <article class="card artifact-card">
+            <h3>Final E-Portfolio</h3>
+
+            <p class="artifact-meta">
+              CCCS 101 Final Project | Website Redesign | CSS Grid, Flexbox, and
+              Responsive Design
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/new.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/new.webp"
+                  alt="Redesigned e-portfolio homepage featuring the Modular Play visual identity and Rubik's Cube-inspired artwork"
+                  width="1200"
+                  height="594"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                The redesigned e-portfolio featuring a Rubik's Cube-inspired
+                visual identity called Modular Play.
+              </figcaption>
+            </figure>
+
+            <p>
+              <strong>What I did:</strong>
+              I redesigned my Lab 4 portfolio with AI-assisted guidance, using a
+              Rubik's Cube-inspired visual identity called Modular Play.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              I practiced using CSS Grid, Flexbox, custom properties, and
+              responsive layouts while improving the consistency of the website.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="personal-projects" class="project-section">
+        <div class="project-section-heading">
+          <span class="section-marker marker-green" aria-hidden="true"></span>
+
+          <h2>Personal Projects</h2>
+        </div>
+
+        <p class="section-description">
+          Software projects that explore practical applications of computing in
+          local communities and agriculture.
+        </p>
+
+        <div class="artifact-grid">
+          <article class="card artifact-card" id="sagip-konek">
+            <h3>Sagip Konek</h3>
+
+            <p class="artifact-meta">
+              Personal Project | Community Aid Coordination Platform | Web
+              Development and Problem-Solving
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/sagipkonek.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/sagipkonek.webp"
+                  alt="Sagip Konek interface for submitting and managing community aid requests"
+                  width="1200"
+                  height="595"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                Sagip Konek's community resource request and aid coordination
+                interface.
+              </figcaption>
+            </figure>
+
+            <p>
+              Sagip Konek is a web-based platform designed to help barangays,
+              donors, and organizations coordinate disaster relief, manage
+              resource requests, and distribute essential assistance to affected
+              communities.
+            </p>
+
+            <p>
+              <strong>What I did:</strong>
+              I explored a community aid coordination platform and documented
+              its interface for this portfolio.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              The project illustrates why clear information, usable interfaces,
+              and organized resource requests matter in disaster relief.
+            </p>
+          </article>
+
+          <article class="card artifact-card" id="umabot">
+            <h3>UmaBot</h3>
+
+            <p class="artifact-meta">
+              Personal Project | Agricultural AI Chatbot Prototype | Artificial
+              Intelligence and Interface Design
+            </p>
+
+            <figure>
+              <a
+                href="assets/images/umabot.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/images/umabot.webp"
+                  alt="UmaBot prototype demonstrating agricultural conversations in Central Bikol"
+                  width="1200"
+                  height="594"
+                  loading="lazy"
+                />
+              </a>
+
+              <figcaption>
+                UmaBot's scripted chatbot demonstration featuring agricultural
+                conversations in Central Bikol.
+              </figcaption>
+            </figure>
+
+            <p>
+              UmaBot is an agricultural AI chatbot prototype designed to help
+              farmers access agricultural information and answers to everyday
+              farming questions in their local language, Central Bikol.
+            </p>
+
+            <p>
+              <strong>What I did:</strong>
+              I explored a scripted agricultural chatbot prototype featuring
+              Central Bikol conversations and documented its interface for this
+              portfolio.
+            </p>
+
+            <p>
+              <strong>What I learned:</strong>
+              The prototype illustrates how local-language interfaces could make
+              agricultural information more accessible, while reliable answers
+              still require verification.
             </p>
           </article>
         </div>
@@ -98,8 +665,9 @@
     <footer class="site-footer">
       <p>
         &copy; 2026 George Andrie P. Villaraza | Camarines Sur Polytechnic
-        Colleges, Nabua, Camarines Sur.
+        Colleges.
       </p>
+
       <p>Built with Semantic HTML5 and Vanilla CSS.</p>
     </footer>
   </body>
