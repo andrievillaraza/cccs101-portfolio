@@ -1987,9 +1987,80 @@ tbody th {
     transform: translate(10px, 8px) rotate(15deg);
 }
 
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.contact-form-section,
+.contact-section {
+    min-width: 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-text);
+    border-top: 5px solid var(--color-primary);
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.85rem 1rem;
+    font: inherit;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-primary);
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.form-group textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.form-note {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    margin-bottom: 0;
+}
+
+.contact-form .btn {
+    align-self: flex-start;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     margin-top: 2rem;
 }
@@ -2001,11 +2072,15 @@ tbody th {
     border: 1px solid var(--color-text);
 }
 
-.contact-card:first-child {
+.contact-card:nth-child(1) {
+    border-top: 5px solid var(--color-yellow);
+}
+
+.contact-card:nth-child(2) {
     border-top: 5px solid var(--color-primary);
 }
 
-.contact-card:last-child {
+.contact-card:nth-child(3) {
     border-top: 5px solid var(--color-green);
 }
 
@@ -2034,7 +2109,7 @@ tbody th {
 
 @media (max-width: 768px) {
     .contact-hero,
-    .contact-grid {
+    .contact-layout {
         grid-template-columns: minmax(0, 1fr);
     }
 
@@ -2050,7 +2125,12 @@ tbody th {
 }
 
 @media (max-width: 600px) {
-    .contact-card {
+    .contact-card,
+    .contact-form {
         padding: 1.25rem;
+    }
+
+    .contact-form .btn {
+        width: 100%;
     }
 }
