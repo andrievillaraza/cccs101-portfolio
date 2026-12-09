@@ -28,7 +28,7 @@ design inspired by the Rubik's Cube.
 | projects.html | Academic artifacts, personal projects, and lessons learned |
 | domains.html | Applied computing, emerging technology, and local technology needs |
 | reflections.html | Digital citizenship, personal growth, and ethical commitments |
-| contact.html | GitHub profile and portfolio repository links |
+| contact.html | Accessible contact form, academic email, and GitHub links |
 
 ## Technologies Used
 
