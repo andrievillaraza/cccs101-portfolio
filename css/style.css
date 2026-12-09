@@ -2107,6 +2107,12 @@ tbody th {
     font-weight: 600;
 }
 
+.back-to-top {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0 3rem;
+}
+
 @media (max-width: 768px) {
     .contact-hero,
     .contact-layout {
