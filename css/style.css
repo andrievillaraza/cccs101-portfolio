@@ -931,18 +931,37 @@ tbody th {
 /* about page */
 
 .about-hero {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr;
-    align-items: center;
-    gap: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
     padding: 4rem 0;
     border-bottom: 2px solid var(--color-text);
 }
 
-.about-introduction {
+.profile-layout {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
     min-width: 0;
 }
 
+.profile-avatar {
+    flex: 0 0 30%;
+    max-width: 300px;
+    min-width: 0;
+    margin: 0;
+    border: 2px solid var(--color-text);
+    background-color: var(--color-surface);
+}
+
+.profile-avatar img {
+    border: none;
+}
+
+.about-introduction {
+    flex: 1;
+    min-width: 0;
+}
 .about-introduction h1 {
     font-size: clamp(2.75rem, 5.5vw, 4.75rem);
     font-weight: 900;
@@ -1011,6 +1030,13 @@ tbody th {
     margin-bottom: 1.5rem;
 }
 
+.profile-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: baseline;
+    gap: 1rem 2rem;
+}
+
 .profile-details dt {
     color: var(--color-muted);
     font-size: 0.75rem;
@@ -1021,13 +1047,11 @@ tbody th {
 
 .profile-details dd {
     font-weight: 600;
-    margin: 0.25rem 0 1rem;
     padding-bottom: 1rem;
     border-bottom: 1px solid var(--color-border);
 }
 
 .profile-details dd:last-child {
-    margin-bottom: 0;
     padding-bottom: 0;
     border-bottom: 0;
 }
@@ -1195,13 +1219,34 @@ tbody th {
 }
 
 @media (max-width: 768px) {
-    .about-hero,
-    .beyond-section {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
     .about-hero {
         padding: 3rem 0;
+        gap: 2rem;
+    }
+
+    .profile-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .profile-avatar {
+        flex: none;
+        width: 100%;
+        max-width: 220px;
+        align-self: center;
+    }
+
+    .about-introduction {
+        width: 100%;
+    }
+
+    .about-introduction h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+    }
+
+    .beyond-section {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .hobby-art {
