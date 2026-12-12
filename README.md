@@ -19,6 +19,10 @@ design inspired by the Rubik's Cube.
 - **GitHub Repository:** https://github.com/andrievillaraza/cccs101-portfolio
 - **Live Website:** https://andrievillaraza.github.io/cccs101-portfolio/
 
+## Recorded Demonstration
+
+[Watch the E-Portfolio Demonstration on YouTube](https://youtu.be/Kha5FrMd9yg)
+
 ## Pages
 
 | Page | Description |
